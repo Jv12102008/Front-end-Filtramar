@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  flex-direction: 0;
+  padding: 0;
+}
+
+:root {
+  --font--Sans: "Open Sans", sans-serif;
+  --font--Port: "Port Lligat Slab", serif;
+  --font--One: "Poiret One", sans-serif;
+}
+
+/* Home */
+#home {
+  width: 100%;
+  height: 612px;
+  background-image: url("../src/assets/fundo.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  color: white;
+}
+#home .container {
+  width: 95%;
+  height: 100%;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30%;
+}
+#home .container .menu-top {
+  display: flex;
+  padding: 10px;
+  gap: 10px;
+  font-family: var(--font--Port);
+  font-size: 30px;
+  justify-content: flex-end;
+}
+#home .container .content {
+  margin-left: 30px;
+  font-family: var(--font--Sans);
+}
+#home .container .content .title {
+  font-size: 140px;
+  font-weight: bold;
+}
+#home .container .content .sub-title {
+  width: 700px;
+  font-family: var(--font--One);
+  font-size: 30px;
+}
+/* Infonmation */
+#information {
+  width: 95%;
+  margin-inline: auto;
+  margin-top: 20px;
+  font-family: var(--font--Sans);
+  flex-direction: column;
+  display: flex;
+  gap: 30px;
+}
+#information .title {
+  font-weight: bold;
+  font-size: 25px;
+}
+#information .content {
+  width: 95%;
+  text-align: justify;
+  flex-direction: column;
+  display: flex;
+  gap: 10px;
+  font-size: 20px;
+}
+#information img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  display: flex;
+  margin-left: 85%;
+}
+/* Graphic */
+#graphics {
+  margin-top: 30px;
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-inline: auto;
+  align-items: center;
+}
+#graphics .graphic{
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+#graphics .graphic .title {
+  font-size: 30px;
+  font-family: var(--font--Sans);
+  font-weight: bold;
+}
+#graphics .graphic img {
+  width: 70%;
+  object-fit: cover;
+}
+#graphics .graphic .description {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 20px;
+  font-family: var(--font--Sans);
+  font-weight: bold;
+}
+/* Comments */
+#comments{
+  margin-top: 30px;
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  margin-inline: auto;
+  align-items: center;
+  gap: 30px;
+}
+#comments .title{
+  font-size: 20px;
+  font-family: var(--font--Sans);
+  font-weight: bold;
+}
+#comments .form{
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  align-items: center;
+}
+input{
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid gray;
+  padding: 5px;
+}
+#comments .form button{
+  width: 60%;
+  height: 30px;
+  padding: 5px;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 14px;
+border: none;
+background-image: linear-gradient(to bottom right, blue, rgb(86, 86, 252));
+}
